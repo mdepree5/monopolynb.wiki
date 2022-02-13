@@ -1,0 +1,1 @@
+[database-schema](https://monopolynb.s3.amazonaws.com/db-schema)
